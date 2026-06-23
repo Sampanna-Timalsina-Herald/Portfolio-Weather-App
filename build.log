@@ -1,0 +1,1460 @@
+﻿
+> weatherapp@1.0.0 build
+> next build
+
+Γû▓ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+node.exe : Found 1 warning while optimizing generated CSS:
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Found 1 warning... generated CSS::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[2mΓöé   }[22m
+[2mΓöé }[22m
+[2mΓöé[22m @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+[2mΓöå[22m        [33m[2m^--[22m @import rules must precede all rules aside from @charset and @layer 
+statements[39m
+[2mΓöå[22m
+[2mΓöé * {[22m
+[2mΓöé   font-family: 'Inter';[22m
+
+
+> Build error occurred
+Error: Turbopack build failed with 53 errors:
+./src/app/favorites/page.jsx:8:1
+Module not found: Can't resolve '@/components/favorites/FavoriteCard'
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m [33mFavoriteCard[0m [36mfrom[0m 
+[32m'@/components/favorites/FavoriteCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:8:1
+Module not found: Can't resolve '@/components/layout/Footer'
+  [90m 6 |[0m [36mimport[0m { [33mHeart[0m } [36mfrom[0m [32m'lucide-react'[0m;
+  [90m 7 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:7:1
+Module not found: Can't resolve '@/components/layout/Footer'
+  [90m 5 |[0m [36mimport[0m { [33mBarChart[0m, [33mBar[0m, [33mXAxis[0m, [33mYAxis[0m, 
+[33mCartesianGrid[0m, [33mTooltip[0m, [33mLegend[0m, [33mResponsiveContainer[0m ..[36m.[0m
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m 9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:7:1
+Module not found: Can't resolve '@/components/layout/Footer'
+  [90m 5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m [33mFavoriteCard[0m [36mfrom[0m [32m'@/components/favorites/FavoriteCard'[0m;
+  [90m 9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:7:1
+Module not found: Can't resolve '@/components/layout/Footer'
+  [90m 5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:6:1
+Module not found: Can't resolve '@/components/layout/Footer'
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+  [90m5 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+[31m[1m>[0m [90m6 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:7:1
+Module not found: Can't resolve '@/components/layout/Navbar'
+  [90m 5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+  [90m 6 |[0m [36mimport[0m { [33mHeart[0m } [36mfrom[0m [32m'lucide-react'[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:6:1
+Module not found: Can't resolve '@/components/layout/Navbar'
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+  [90m5 |[0m [36mimport[0m { [33mBarChart[0m, [33mBar[0m, [33mXAxis[0m, [33mYAxis[0m, 
+[33mCartesianGrid[0m, [33mTooltip[0m, [33mLegend[0m, [33mResponsiveContainer[0m }.[36m..[0m
+[31m[1m>[0m [90m6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:6:1
+Module not found: Can't resolve '@/components/layout/Navbar'
+  [90m4 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m'next/navigation'[0m;
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+[31m[1m>[0m [90m6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m8 |[0m [36mimport[0m [33mFavoriteCard[0m [36mfrom[0m [32m'@/components/favorites/FavoriteCard'[0m;
+  [90m9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:6:1
+Module not found: Can't resolve '@/components/layout/Navbar'
+  [90m4 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m'next/navigation'[0m;
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+[31m[1m>[0m [90m6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:5:1
+Module not found: Can't resolve '@/components/layout/Navbar'
+  [90m3 |[0m [36mimport[0m [33mReact[0m, { useState } [36mfrom[0m [32m'react'[0m;
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m;
+[31m[1m>[0m [90m5 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m7 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:17:1
+Module not found: Can't resolve '@/components/news/NewsCard'
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+[31m[1m>[0m [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+  [90m20 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:8:1
+Module not found: Can't resolve '@/components/search/SearchBar'
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m11 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:8:1
+Module not found: Can't resolve '@/components/search/SearchBar'
+  [90m 6 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:17:1
+Module not found: Can't resolve '@/components/ui/GlassCard'
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+[31m[1m>[0m [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m20 |[0m [36mimport[0m {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:9:1
+Module not found: Can't resolve '@/components/ui/GlassCard'
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m11 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m12 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:10:1
+Module not found: Can't resolve '@/components/ui/GlassCard'
+  [90m 8 |[0m [36mimport[0m [33mFavoriteCard[0m [36mfrom[0m [32m'@/components/favorites/FavoriteCard'[0m;
+  [90m 9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+[31m[1m>[0m [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m12 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m13 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:7:1
+Module not found: Can't resolve '@/components/ui/GlassCard'
+  [90m 5 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m 6 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m 9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m10 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:15:1
+Module not found: Can't resolve '@/components/ui/LoadingSkeleton'
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+[31m[1m>[0m [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m 
+[32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:11:1
+Module not found: Can't resolve '@/components/ui/LoadingSkeleton'
+  [90m 9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m 
+[32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mCompare[0m() {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:9:1
+Module not found: Can't resolve '@/components/ui/LoadingSkeleton'
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 8 |[0m [36mimport[0m [33mFavoriteCard[0m [36mfrom[0m [32m'@/components/favorites/FavoriteCard'[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m 
+[32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m12 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:15:1
+Module not found: Can't resolve '@/components/ui/LoadingSkeleton'
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+[31m[1m>[0m [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m 
+[32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:16:1
+Module not found: Can't resolve '@/components/ui/Toast'
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+[31m[1m>[0m [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:10:1
+Module not found: Can't resolve '@/components/ui/Toast'
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m 9 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+[31m[1m>[0m [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m12 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m13 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:11:1
+Module not found: Can't resolve '@/components/ui/Toast'
+  [90m 9 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m13 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m14 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:16:1
+Module not found: Can't resolve '@/components/ui/Toast'
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+[31m[1m>[0m [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:8:1
+Module not found: Can't resolve '@/components/ui/Toast'
+  [90m 6 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 7 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m10 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m11 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:12:1
+Module not found: Can't resolve '@/components/weather/AQICard'
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:12:1
+Module not found: Can't resolve '@/components/weather/AQICard'
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:9:1
+Module not found: Can't resolve '@/components/weather/CurrentWeather'
+  [90m 7 |[0m [36mimport[0m [33mNavbar[0m [36mfrom[0m [32m'@/components/layout/Navbar'[0m;
+  [90m 8 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:9:1
+Module not found: Can't resolve '@/components/weather/CurrentWeather'
+  [90m 7 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:11:1
+Module not found: Can't resolve '@/components/weather/DailyForecast'
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/DailyForecast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:11:1
+Module not found: Can't resolve '@/components/weather/DailyForecast'
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+  [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/DailyForecast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:10:1
+Module not found: Can't resolve '@/components/weather/HourlyForecast'
+  [90m 8 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m'@/components/layout/Footer'[0m;
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+[31m[1m>[0m [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:10:1
+Module not found: Can't resolve '@/components/weather/HourlyForecast'
+  [90m 8 |[0m [36mimport[0m [33mSearchBar[0m [36mfrom[0m [32m'@/components/search/SearchBar'[0m;
+  [90m 9 |[0m [36mimport[0m [33mCurrentWeatherCard[0m [36mfrom[0m 
+[32m'@/components/weather/CurrentWeather'[0m;
+[31m[1m>[0m [90m10 |[0m [36mimport[0m [33mHourlyForecastCard[0m [36mfrom[0m 
+[32m'@/components/weather/HourlyForecast'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:13:1
+Module not found: Can't resolve '@/components/weather/WeatherAlerts'
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+[31m[1m>[0m [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m 
+[32m'@/components/weather/WeatherAlerts'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:13:1
+Module not found: Can't resolve '@/components/weather/WeatherAlerts'
+  [90m11 |[0m [36mimport[0m [33mDailyForecastCard[0m [36mfrom[0m [32m'@/components/weather/DailyForecast'[0m;
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+[31m[1m>[0m [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m 
+[32m'@/components/weather/WeatherAlerts'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m [32m'@/components/weather/WeatherCharts'[0m;
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:14:1
+Module not found: Can't resolve '@/components/weather/WeatherCharts'
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+[31m[1m>[0m [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m 
+[32m'@/components/weather/WeatherCharts'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:14:1
+Module not found: Can't resolve '@/components/weather/WeatherCharts'
+  [90m12 |[0m [36mimport[0m [33mAQICard[0m [36mfrom[0m [32m'@/components/weather/AQICard'[0m;
+  [90m13 |[0m [36mimport[0m [33mWeatherAlerts[0m [36mfrom[0m [32m'@/components/weather/WeatherAlerts'[0m;
+[31m[1m>[0m [90m14 |[0m [36mimport[0m [33mWeatherCharts[0m [36mfrom[0m 
+[32m'@/components/weather/WeatherCharts'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/layout.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  [90m1 |[0m [36mimport[0m [33mReact[0m [36mfrom[0m [32m'react'[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mThemeProvider[0m } [36mfrom[0m [32m'@/context/ThemeContext'[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m [32m'./globals.css'[0m;
+  [90m4 |[0m
+  [90m5 |[0m [36mexport[0m [36mconst[0m metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:19:1
+Module not found: Can't resolve '@/hooks/useFavorites'
+  [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+[31m[1m>[0m [90m19 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m20 |[0m [36mimport[0m {
+  [90m21 |[0m   getCurrentWeather,
+  [90m22 |[0m   getForecast,
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:12:1
+Module not found: Can't resolve '@/hooks/useFavorites'
+  [90m10 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+[31m[1m>[0m [90m12 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m14 |[0m
+  [90m15 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mFavorites[0m() {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:11:1
+Module not found: Can't resolve '@/hooks/useFavorites'
+  [90m 9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m10 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m
+  [90m13 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mSettings[0m() {
+  [90m14 |[0m   [36mconst[0m [unit, setUnit] = useLocalStorage([32m'unit'[0m, [32m'metric'[0m);
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:19:1
+Module not found: Can't resolve '@/hooks/useGeolocation'
+  [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+[31m[1m>[0m [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m20 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m21 |[0m [36mimport[0m {
+  [90m22 |[0m   getCurrentWeather,
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:18:1
+Module not found: Can't resolve '@/hooks/useLocalStorage'
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+[31m[1m>[0m [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m19 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m20 |[0m [36mimport[0m {
+  [90m21 |[0m   getCurrentWeather,
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:18:1
+Module not found: Can't resolve '@/hooks/useLocalStorage'
+  [90m16 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m17 |[0m [36mimport[0m [33mNewsCard[0m [36mfrom[0m [32m'@/components/news/NewsCard'[0m;
+[31m[1m>[0m [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+  [90m20 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m21 |[0m [36mimport[0m {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:9:1
+Module not found: Can't resolve '@/hooks/useLocalStorage'
+  [90m 7 |[0m [36mimport[0m [33mGlassCard[0m [36mfrom[0m [32m'@/components/ui/GlassCard'[0m;
+  [90m 8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m11 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m12 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:20:1
+Module not found: Can't resolve '@/hooks/useSearchHistory'
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+[31m[1m>[0m [90m20 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m21 |[0m [36mimport[0m {
+  [90m22 |[0m   getCurrentWeather,
+  [90m23 |[0m   getForecast,
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/settings/page.jsx:10:1
+Module not found: Can't resolve '@/hooks/useSearchHistory'
+  [90m 8 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m 9 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+[31m[1m>[0m [90m10 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+  [90m12 |[0m
+  [90m13 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mSettings[0m() {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/settings/page.jsx [Client Component Browser]
+    ./src/app/settings/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/settings/page.jsx [Client Component SSR]
+    ./src/app/settings/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/city/[city]/page.jsx:20:1
+Module not found: Can't resolve '@/lib/api/weather'
+  [90m18 |[0m [36mimport[0m useLocalStorage [36mfrom[0m [32m'@/hooks/useLocalStorage'[0m;
+  [90m19 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+[31m[1m>[0m [90m20 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m21 |[0m   getCurrentWeather,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m22 |[0m   getForecast,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m23 |[0m   getAQI,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m24 |[0m   getAlerts,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m25 |[0m   getCoordsByCity,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m26 |[0m } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m27 |[0m
+  [90m28 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mCityPage[0m() {
+  [90m29 |[0m   [36mconst[0m params = useParams();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/city/[city]/page.jsx [Client Component Browser]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/city/[city]/page.jsx [Client Component SSR]
+    ./src/app/city/[city]/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/compare/page.jsx:12:1
+Module not found: Can't resolve '@/lib/api/weather'
+  [90m10 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m11 |[0m [36mimport[0m [33mLoadingSkeleton[0m [36mfrom[0m [32m'@/components/ui/LoadingSkeleton'[0m;
+[31m[1m>[0m [90m12 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m 
+[32m'@/lib/api/weather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mCompare[0m() {
+  [90m15 |[0m   [36mconst[0m [cityA, setCityA] = useState([36mnull[0m);
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/compare/page.jsx [Client Component Browser]
+    ./src/app/compare/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/compare/page.jsx [Client Component SSR]
+    ./src/app/compare/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/favorites/page.jsx:13:1
+Module not found: Can't resolve '@/lib/api/weather'
+  [90m11 |[0m [36mimport[0m [33mToast[0m [36mfrom[0m [32m'@/components/ui/Toast'[0m;
+  [90m12 |[0m [36mimport[0m useFavorites [36mfrom[0m [32m'@/hooks/useFavorites'[0m;
+[31m[1m>[0m [90m13 |[0m [36mimport[0m { getCurrentWeather, getCoordsByCity } [36mfrom[0m 
+[32m'@/lib/api/weather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m14 |[0m
+  [90m15 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mFavorites[0m() {
+  [90m16 |[0m   [36mconst[0m router = useRouter();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/favorites/page.jsx [Client Component Browser]
+    ./src/app/favorites/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/favorites/page.jsx [Client Component SSR]
+    ./src/app/favorites/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/page.jsx:21:1
+Module not found: Can't resolve '@/lib/api/weather'
+  [90m19 |[0m [36mimport[0m useGeolocation [36mfrom[0m [32m'@/hooks/useGeolocation'[0m;
+  [90m20 |[0m [36mimport[0m useSearchHistory [36mfrom[0m [32m'@/hooks/useSearchHistory'[0m;
+[31m[1m>[0m [90m21 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m22 |[0m   getCurrentWeather,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m23 |[0m   getForecast,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m24 |[0m   getAQI,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m25 |[0m   getAlerts,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m26 |[0m   getCoordsByCity,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m27 |[0m   getNewsArticles,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m28 |[0m } [36mfrom[0m [32m'@/lib/api/weather'[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m29 |[0m
+  [90m30 |[0m [36mconst[0m pageVariants = {
+  [90m31 |[0m   initial: { opacity: [35m0[0m, y: [35m20[0m },
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/app/favorites/page.jsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:17:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:17:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:10:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:15:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:15:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:16:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:10:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:16:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:12:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:12:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:10:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:10:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:13:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:13:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:14:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:14:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/layout.jsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:19:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:12:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:19:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:18:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:18:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:20:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/settings/page.jsx:10:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/city/[city]/page.jsx:20:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/compare/page.jsx:12:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/favorites/page.jsx:13:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/page.jsx:21:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
